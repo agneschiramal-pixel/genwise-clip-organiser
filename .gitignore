@@ -1,0 +1,18 @@
+# Video files - don't upload to GitHub (too large)
+raw_footage/
+organised/thumbnails/
+organised/*.html
+organised/*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude settings
+.claude/
